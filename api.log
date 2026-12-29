@@ -1,0 +1,30 @@
+2026-12-29 20:48:13,887 INFO API запущено, база: my_app.db
+2026-12-29 21:16:47,270 INFO Список витрат: 10 шт. (category=None, required=None)
+2026-12-29 21:19:12,698 INFO Додано витрату id=11: 85.0 грн
+2026-12-29 21:27:47,815 WARNING Витрату id=999 не знайдено
+2026-12-29 21:31:42,132 WARNING 422 POST /api/expenses: [{'type': 'greater_than', 'loc': ('body', 'amount'), 'msg': 'Input should be greater than 0', 'input': 0, 'ctx': {'gt': 0.0}}]
+2026-12-29 21:44:25,288 INFO Змінено витрату id=11: {'amount': 120.0}
+2026-12-29 21:48:18,413 INFO Видалено витрату id=11
+2026-12-29 21:50:34,166 WARNING Витрату id=11 не знайдено
+2026-12-29 21:53:36,040 INFO Список витрат: 10 шт. (category=None, required=None)
+2026-12-29 21:57:02,257 INFO Список витрат: 10 шт. (category=None, required=None)
+2026-12-29 21:57:02,314 INFO Додано витрату id=11: 60.0 грн
+2026-12-29 21:57:02,389 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 21:58:12,630 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 21:58:32,680 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 21:58:32,757 INFO Змінено витрату id=11: {'date': datetime.date(2026, 12, 29), 'category_id': 2, 'amount': 75.0}
+2026-12-29 21:58:32,832 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 22:01:31,864 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 22:01:31,912 WARNING 422 POST /api/expenses: [{'type': 'greater_than', 'loc': ('body', 'amount'), 'msg': 'Input should be greater than 0', 'input': 0.0, 'ctx': {'gt': 0.0}}]
+2026-12-29 22:02:30,721 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 22:02:30,769 WARNING 422 POST /api/expenses: [{'type': 'greater_than', 'loc': ('body', 'amount'), 'msg': 'Input should be greater than 0', 'input': 0.0, 'ctx': {'gt': 0.0}}]
+2026-12-29 22:04:16,421 INFO API зупинено
+2026-12-29 22:09:29,413 INFO API запущено, база: my_app.db
+2026-12-29 22:09:55,629 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 22:10:15,981 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 22:10:59,848 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 22:11:02,165 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 22:11:03,005 INFO Список витрат: 11 шт. (category=None, required=None)
+2026-12-29 22:11:03,078 INFO Видалено витрату id=11
+2026-12-29 22:11:03,156 INFO Список витрат: 10 шт. (category=None, required=None)
+2026-12-29 22:11:51,822 INFO API зупинено
